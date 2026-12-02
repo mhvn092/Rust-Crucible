@@ -1,0 +1,6 @@
+[package]
+name = "ex08_iterators_and_closures"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

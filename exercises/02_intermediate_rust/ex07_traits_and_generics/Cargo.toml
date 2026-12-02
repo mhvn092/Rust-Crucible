@@ -1,0 +1,6 @@
+[package]
+name = "ex07_traits_and_generics"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

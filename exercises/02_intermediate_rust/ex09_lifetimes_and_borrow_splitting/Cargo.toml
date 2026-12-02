@@ -1,0 +1,6 @@
+[package]
+name = "ex09_lifetimes_and_borrow_splitting"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

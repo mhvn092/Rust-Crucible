@@ -1,0 +1,6 @@
+[package]
+name = "ex19_send_sync_and_typestate"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

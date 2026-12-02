@@ -1,0 +1,6 @@
+[package]
+name = "ex13_drop_raii_and_zeroize"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

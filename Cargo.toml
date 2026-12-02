@@ -1,0 +1,52 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/crucible",
+    "exercises/01_basics_and_ownership/ex01_variables_immutability_shadowing",
+    "exercises/01_basics_and_ownership/ex02_ownership_and_moves",
+    "exercises/01_basics_and_ownership/ex03_borrowing_and_slices",
+    "exercises/01_basics_and_ownership/ex04_structs_enums_pattern_matching",
+    "exercises/01_basics_and_ownership/ex05_option_result_and_errors",
+    "exercises/02_intermediate_rust/ex06_collections_and_hashmaps",
+    "exercises/02_intermediate_rust/ex07_traits_and_generics",
+    "exercises/02_intermediate_rust/ex08_iterators_and_closures",
+    "exercises/02_intermediate_rust/ex09_lifetimes_and_borrow_splitting",
+    "exercises/02_intermediate_rust/ex10_closures_hrtb_and_cow",
+    "exercises/03_interior_mutability_and_smart_pointers/ex11_box_rc_and_weak_cycles",
+    "exercises/03_interior_mutability_and_smart_pointers/ex12_cell_refcell_interior_mutability",
+    "exercises/03_interior_mutability_and_smart_pointers/ex13_drop_raii_and_zeroize",
+    "exercises/03_interior_mutability_and_smart_pointers/ex14_pin_and_self_referential_basics",
+    "exercises/04_concurrency_and_sync/ex15_threads_scoped_and_channels",
+    "exercises/04_concurrency_and_sync/ex16_arc_mutex_rwlock_deadlocks",
+    "exercises/04_concurrency_and_sync/ex17_condvar_and_barrier",
+    "exercises/04_concurrency_and_sync/ex18_atomics_and_memory_ordering",
+    "exercises/04_concurrency_and_sync/ex19_send_sync_and_typestate",
+    "exercises/05_rust_gotchas/ex20_mutex_guard_across_await_and_temporaries",
+    "exercises/05_rust_gotchas/ex21_panic_safety_and_unwind",
+    "exercises/05_rust_gotchas/ex22_integer_overflow_slices_and_utf8",
+    "exercises/05_rust_gotchas/ex23_drop_order_and_hashmap_dos_eq",
+    "exercises/05_rust_gotchas/ex24_macro_hygiene_and_generics_gotchas",
+    "exercises/06_async_and_boss_concurrency/ex25_futures_by_hand_wakers",
+    "exercises/06_async_and_boss_concurrency/ex26_async_channels_select_cancellation",
+    "exercises/06_async_and_boss_concurrency/ex27_async_worker_pool_backpressure",
+    "exercises/06_async_and_boss_concurrency/ex28_async_singleflight",
+    "exercises/06_async_and_boss_concurrency/ex29_async_rate_limiter_token_bucket",
+    "exercises/06_async_and_boss_concurrency/ex30_fifo_weighted_semaphore",
+    "exercises/06_async_and_boss_concurrency/ex31_actor_supervisor_and_graceful_stop",
+    "exercises/06_async_and_boss_concurrency/ex32_concurrent_dag_executor",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["rt", "rt-multi-thread", "sync", "time", "macros", "test-util"] }
+
+# Fast local dev profile: skip heavy DWARF debuginfo & optimize deps slightly for runtime tests
+[profile.dev]
+debug = "line-tables-only"
+incremental = true
+
+[profile.dev.package."*"]
+opt-level = 1

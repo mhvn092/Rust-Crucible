@@ -1,0 +1,7 @@
+[package]
+name = "ex27_async_worker_pool_backpressure"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

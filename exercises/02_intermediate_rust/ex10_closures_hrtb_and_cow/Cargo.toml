@@ -1,0 +1,6 @@
+[package]
+name = "ex10_closures_hrtb_and_cow"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "ex14_pin_and_self_referential_basics"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "ex21_panic_safety_and_unwind"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

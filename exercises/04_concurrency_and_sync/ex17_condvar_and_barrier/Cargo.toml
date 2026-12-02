@@ -1,0 +1,6 @@
+[package]
+name = "ex17_condvar_and_barrier"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

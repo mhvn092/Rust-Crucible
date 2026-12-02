@@ -1,0 +1,6 @@
+[package]
+name = "ex20_mutex_guard_across_await_and_temporaries"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

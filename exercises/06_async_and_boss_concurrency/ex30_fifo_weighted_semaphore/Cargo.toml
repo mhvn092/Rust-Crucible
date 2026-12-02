@@ -1,0 +1,7 @@
+[package]
+name = "ex30_fifo_weighted_semaphore"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

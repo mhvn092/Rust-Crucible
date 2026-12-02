@@ -1,0 +1,6 @@
+[package]
+name = "ex02_ownership_and_moves"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

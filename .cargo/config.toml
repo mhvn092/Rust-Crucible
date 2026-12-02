@@ -1,0 +1,21 @@
+# Safe out-of-the-box defaults for rust-crucible.
+# To turn on ultra-fast builds, copy or uncomment the options below once installed!
+
+[build]
+# Use parallel frontend / pipelined compilation
+pipelining = true
+
+# Optional: uncomment after `cargo install sccache` (or distro package)
+# rustc-wrapper = "sccache"
+
+# Optional: uncomment on Linux after installing `wild` or `mold` linker:
+# [target.x86_64-unknown-linux-gnu]
+# linker = "clang"
+# rustflags = ["-C", "link-arg=-fuse-ld=mold"]
+# (or for `wild`: rustflags = ["-C", "link-arg=--ld-path=wild"])
+
+# Optional: uncomment on nightly after `rustup component add rustc-codegen-cranelift-preview`
+# [unstable]
+# codegen-backend = true
+# [profile.dev]
+# codegen-backend = "cranelift"

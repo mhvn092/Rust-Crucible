@@ -1,0 +1,7 @@
+[package]
+name = "ex28_async_singleflight"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

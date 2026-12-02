@@ -1,0 +1,6 @@
+[package]
+name = "ex11_box_rc_and_weak_cycles"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

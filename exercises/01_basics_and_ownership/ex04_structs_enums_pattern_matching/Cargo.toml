@@ -1,0 +1,6 @@
+[package]
+name = "ex04_structs_enums_pattern_matching"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

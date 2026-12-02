@@ -1,0 +1,7 @@
+[package]
+name = "ex25_futures_by_hand_wakers"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

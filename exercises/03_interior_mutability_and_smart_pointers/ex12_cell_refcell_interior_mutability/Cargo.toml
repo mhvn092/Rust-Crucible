@@ -1,0 +1,6 @@
+[package]
+name = "ex12_cell_refcell_interior_mutability"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

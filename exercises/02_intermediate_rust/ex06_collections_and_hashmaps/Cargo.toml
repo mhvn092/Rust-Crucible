@@ -1,0 +1,6 @@
+[package]
+name = "ex06_collections_and_hashmaps"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

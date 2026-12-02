@@ -1,0 +1,6 @@
+[package]
+name = "ex22_integer_overflow_slices_and_utf8"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

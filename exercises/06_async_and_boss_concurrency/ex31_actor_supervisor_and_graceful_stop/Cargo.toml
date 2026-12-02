@@ -1,0 +1,7 @@
+[package]
+name = "ex31_actor_supervisor_and_graceful_stop"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

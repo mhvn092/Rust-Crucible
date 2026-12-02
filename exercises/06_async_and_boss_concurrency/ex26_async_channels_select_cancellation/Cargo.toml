@@ -1,0 +1,7 @@
+[package]
+name = "ex26_async_channels_select_cancellation"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+tokio.workspace = true

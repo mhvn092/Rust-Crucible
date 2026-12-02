@@ -1,0 +1,6 @@
+[package]
+name = "ex16_arc_mutex_rwlock_deadlocks"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

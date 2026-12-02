@@ -1,0 +1,6 @@
+[package]
+name = "ex23_drop_order_and_hashmap_dos_eq"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

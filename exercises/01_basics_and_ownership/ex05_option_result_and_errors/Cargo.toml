@@ -1,0 +1,6 @@
+[package]
+name = "ex05_option_result_and_errors"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "ex15_threads_scoped_and_channels"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

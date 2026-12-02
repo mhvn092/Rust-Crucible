@@ -1,0 +1,6 @@
+[package]
+name = "ex03_borrowing_and_slices"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

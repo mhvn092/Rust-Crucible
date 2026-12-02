@@ -1,0 +1,6 @@
+[package]
+name = "ex24_macro_hygiene_and_generics_gotchas"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
