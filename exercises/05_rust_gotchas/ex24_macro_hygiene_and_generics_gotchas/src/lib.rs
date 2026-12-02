@@ -9,9 +9,13 @@ macro_rules! kv_map {
         std::collections::HashMap::new()
     };
     ( $( $k:expr => $v:expr ),+ $(,)? ) => {{
-        // TODO: create mut map, insert pairs, return map
-        let _ = ($( ($k, $v) ),+);
-        todo!()
+        // TODO: create mut map, insert pairs, and return map (remove `todo!()`)
+        if true {
+            todo!("implement kv_map! macro");
+        }
+        let mut _m = std::collections::HashMap::new();
+        $( _m.insert($k, $v); )+
+        _m
     }};
 }
 

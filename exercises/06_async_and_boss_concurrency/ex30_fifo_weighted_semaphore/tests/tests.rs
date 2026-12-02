@@ -10,7 +10,9 @@ async fn test_fifo_fairness_and_head_drop_unblocks_behind() {
     // Heavy waiter (8) queues at head
     let sem_h = sem.clone();
     let heavy = tokio::spawn(async move {
-        timeout(Duration::from_millis(30), sem_h.acquire(8)).await
+        timeout(Duration::from_millis(30), sem_h.acquire(8))
+            .await
+            .is_err()
     });
     sleep(Duration::from_millis(10)).await;
 
@@ -22,7 +24,7 @@ async fn test_fifo_fairness_and_head_drop_unblocks_behind() {
     let light = tokio::spawn(async move { sem_l.acquire(2).await.is_ok() });
 
     // Once heavy times out and drops its future, light MUST wake up immediately!
-    assert!(heavy.await.unwrap().is_err());
+    assert!(heavy.await.unwrap());
     assert!(timeout(Duration::from_millis(150), light).await.unwrap().unwrap());
 
     drop(p6);
